@@ -1,7 +1,1 @@
-Welcome to the H4D wiki!
-
-Editing the page!
-
-Stefani was here
-
-Hello world from Yowano
+Welcome to our project for Hacking 4 Defense as part of our class IT4077C, each week we will make a weekly blog post to provide updates on our project
