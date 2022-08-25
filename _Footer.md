@@ -1,3 +1,1 @@
-sss
-
-This is an edit made collaboratively! :)
+This is a footer
