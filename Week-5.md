@@ -38,4 +38,4 @@ While there are some good aspects to the dashboard, like visualizing where the m
 # ● Photos, videos, or other media regarding your meetings and interviews
 There were no photos, videos, or other media regarding our meetings and interviews. We took notes during the interviews for the purpose of bringing questions and observations to our mentor and sponsor.
 # ● Changes to your Mission Model Canvas
-This week, the only change is adding one new beneficiary.
+This week, the only change is adding one new beneficiary, Ray Ozment. No other changes noted.
