@@ -29,6 +29,8 @@ application. Although Ray did not have any prior experience with cyber his user 
 valued. He allowed our group to understand a completely new user perspective, outside of the cyber 
 realm. His input has allowed us to broaden our scope for such a tool from cyber exercises to a vast 
 majority of exercises and simulations that are government run. 
+
+Tyler - We interviewed Tyler about the approach towards solving the problem. His insight into system analysis and design allowed us to learn from his experience about approaching system redesign methodologies. Although not a beneficiary of CAT, he was able to provide subject matter expertise allowing us to better understand the type of questions we should be asking various user archetypes.
 # ● Hypotheses you tested
 This week we tested hypotheses on data views in the program. We also tested our hypotheses about 
 how the program needs to have improvements made to it rather than the issues being user-based 
