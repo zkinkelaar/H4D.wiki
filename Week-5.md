@@ -35,3 +35,7 @@ how the program needs to have improvements made to it rather than the issues bei
 issues.
 # ● Results you found
 While there are some good aspects to the dashboard, like visualizing where the measurables are in progress, it needs to be less taxing to enter in the observations and the CAT has a hard time quantifying the measurables. Kibana may be a possibility, but there are options to be explored.
+# ● Photos, videos, or other media regarding your meetings and interviews
+There were no photos, videos, or other media regarding our meetings and interviews. We took notes during the interviews for the purpose of bringing questions and observations to our mentor and sponsor.
+# ● Changes to your Mission Model Canvas
+This week, the only change is adding one new beneficiary.
