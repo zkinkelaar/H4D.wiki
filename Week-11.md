@@ -1,11 +1,11 @@
 # ● A weekly narrative of the beneficiaries you interviewed
-This week, we did not have any beneficiaries to interview due to scheduling conflicts.
+DJ - This week we interviewed DJ and learned about the creation of the program. We learned how the program was designed and the methodologies that went behind it. We learned that when it was designed it is believed that their was no research done to existing programs to verify if something else can be used or built off of
 
 # ● Hypotheses you tested
-The CAT could be applied to a wider range of training/testing throughout the government. Although it has been utilized for cyber exercises, there could be a wider application.
+That CAT can be built off of another program.
 
 # ● Results you found
-Considered other possible solutions similar to the CAT and consolidated our interview notes together to find the common features that were requested by our beneficiaries.
+No research was done into if this would be an option by the original creators, we researched this and determined that we could not find a 1 to 1 solution for this system.
 
 # ● Photos, videos, or other media regarding your meetings and interviews
 We did not receive any media that we wish to share in our blog posts at this time.
